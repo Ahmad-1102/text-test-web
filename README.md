@@ -15,7 +15,7 @@ Technologies Used
 
 Getting Started
 1. Clone the repository
-2. Open `index.html` in your browser
+2. Open `Youtube.html` in your browser or click the link in about section
 3. That's it! No build process needed
 
 Learning Outcomes
