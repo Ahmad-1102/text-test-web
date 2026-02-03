@@ -34,4 +34,5 @@ Future Improvements
 ###You will notice that it's supersimpledev html css course project,yeah,but I build the most of it by myself. 
 
 ###Author
-Ahmad - Learning web development through projects
+Ahmad - Learning web development through projects,I start learning recently
+
